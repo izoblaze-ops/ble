@@ -1,8 +1,53 @@
 .app-shell {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
-  padding: 3rem 1.5rem 4rem;
+  gap: 1.25rem;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  backdrop-filter: blur(10px);
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.theme-toggle {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  border-radius: 999px;
+  padding: 0.55rem 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.brand {
+  color: var(--text-h);
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+.topnav {
+  display: flex;
+  gap: 1rem;
+}
+
+.topnav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
 }
 
 .hero-card {
@@ -53,6 +98,17 @@
   box-shadow: var(--shadow);
 }
 
+.status-pill {
+  display: inline-flex;
+  margin-top: 1rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
 .primary {
   background: var(--accent);
   color: white;
@@ -70,7 +126,9 @@
   gap: 1rem;
 }
 
-.feature-grid article {
+.feature-grid article,
+.info-panel,
+.contact-card {
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 18px;
@@ -78,9 +136,24 @@
   text-align: left;
 }
 
-.feature-grid h2 {
+.feature-grid h2,
+.info-panel h2,
+.contact-card h2 {
   margin-bottom: 0.5rem;
   font-size: 1.1rem;
+}
+
+.info-panel {
+  background: linear-gradient(135deg, #f8f7ff, #ffffff);
+}
+
+.contact-card {
+  background: #111827;
+  color: white;
+}
+
+.contact-card p {
+  color: rgba(255, 255, 255, 0.8);
 }
 
 @media (max-width: 768px) {
@@ -90,5 +163,15 @@
 
   .feature-grid {
     grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 0.75rem;
+    border-radius: 1rem;
+  }
+
+  .topbar-actions {
+    flex-direction: column;
   }
 }

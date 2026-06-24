@@ -13,7 +13,20 @@
   --bg: #ffffff;
   --border: #e5e7eb;
   --accent: #7c3aed;
+  --accent-bg: rgba(124, 58, 237, 0.12);
   --shadow: rgba(17, 24, 39, 0.08) 0 10px 30px -10px;
+}
+
+:root[data-theme='dark'] {
+  color: #f3f4f6;
+  background: #0f172a;
+  --text: #cbd5e1;
+  --text-h: #f8fafc;
+  --bg: #111827;
+  --border: #334155;
+  --accent: #a78bfa;
+  --accent-bg: rgba(167, 139, 250, 0.18);
+  --shadow: rgba(2, 6, 23, 0.4) 0 10px 30px -10px;
 }
 
 * {

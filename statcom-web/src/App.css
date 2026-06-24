@@ -136,6 +136,18 @@
   text-align: left;
 }
 
+.tutorial-code {
+  display: block;
+  margin-top: 0.6rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 8px;
+  background: #111827;
+  color: #f9fafb;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.9rem;
+  overflow-x: auto;
+}
+
 .feature-grid h2,
 .info-panel h2,
 .contact-card h2 {

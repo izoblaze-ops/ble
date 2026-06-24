@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import Header from './components/Header'
+import Carousel from './components/Carousel'
 import './App.css'
 
 function App() {
@@ -16,69 +18,68 @@ function App() {
 
   return (
     <main className="app-shell">
-      <header className="topbar">
-        <a className="brand" href="#">
-          Statcom
-        </a>
-        <div className="topbar-actions">
-          <nav className="topnav" aria-label="Primary navigation">
-            <a href="#features">Features</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-          </nav>
-          <button
-            type="button"
-            className="theme-toggle"
-            onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}
-          >
-            {theme === 'light' ? '🌙 Dark' : '☀️ Light'}
-          </button>
-        </div>
-      </header>
+      <Header theme={theme} onToggleTheme={() => setTheme(theme === 'light' ? 'dark' : 'light')} />
 
       <section className="hero-card">
-        <p className="eyebrow">Statcom Web</p>
-        <h1>Build modern web experiences with confidence.</h1>
+        <p className="eyebrow">Beginner Tutorial</p>
+        <h1>How to build this website step by step.</h1>
         <p className="lead">
-          This React + Vite app is ready for your content, product page, or next project.
+          These are the simple beginner-friendly steps to create your own web page using React with Yarn and Create React App.
         </p>
         <div className="actions">
-          <a className="primary" href="https://react.dev" target="_blank" rel="noreferrer">
-            Get started
+          <a className="primary" href="#steps">
+            View steps
           </a>
           <a className="secondary" href="https://vite.dev/guide/" target="_blank" rel="noreferrer">
-            Read docs
+            Learn more
           </a>
         </div>
-        <div className="status-pill">Live preview ready for your next idea.</div>
+        <div className="status-pill">Easy, clear, and beginner-friendly.</div>
       </section>
 
-      <section className="feature-grid" id="features" aria-label="Highlights">
+      <Carousel />
+
+      <section className="feature-grid" id="steps" aria-label="Tutorial steps">
         <article>
-          <h2>Fast setup</h2>
-          <p>Vite gives you a quick development cycle and instant feedback.</p>
+          <h2>1. Create the project</h2>
+          <p>Use Yarn with Create React App to create a new React project in your folder.</p>
+          <code className="tutorial-code">yarn create react-app stratcom</code>
         </article>
         <article>
-          <h2>Flexible UI</h2>
-          <p>Easy to tailor for dashboards, landing pages, and product demos.</p>
+          <h2>2. Open the app</h2>
+          <p>Go into the project folder and run the development server with Yarn.</p>
+          <code className="tutorial-code">cd stratcom</code>
+          <code className="tutorial-code">yarn start</code>
         </article>
         <article>
-          <h2>Ready to grow</h2>
-          <p>Start with this shell and add features as your app expands.</p>
+          <h2>3. Edit the page</h2>
+          <p>Change the main file to add text, buttons, and sections.</p>
+        </article>
+        <article>
+          <h2>4. Add styling</h2>
+          <p>Use CSS to make the page look neat and attractive.</p>
+        </article>
+        <article>
+          <h2>5. Test your work</h2>
+          <p>Open the preview in the browser and check everything carefully.</p>
+        </article>
+        <article>
+          <h2>6. Share your website</h2>
+          <p>Build the project and publish it online when you are ready.</p>
         </article>
       </section>
 
       <section className="info-panel" id="about">
-        <h2>Why this starter works</h2>
+        <h2>Why this tutorial is simple</h2>
         <p>
-          It gives you a clean layout, simple navigation, and a solid base for building your
-          own product experience.
+          It breaks the web-building process into short, easy steps so beginners can understand
+          how everything fits together.
         </p>
       </section>
 
       <section className="contact-card" id="contact">
-        <h2>Let’s build something useful</h2>
-        <p>Use this as the foundation for your app, landing page, or client demo.</p>
+        <h2>Ready to create your own web page?</h2>
+        <p>Follow these steps, practice often, and your website will become easier to build each time.</p>
       </section>
     </main>
   )
